@@ -57,7 +57,7 @@ md-filled-tonal-icon-button > .iconBadge{
 #refreshBrowser.green md-filled-button{
 	--md-sys-color-primary: var(--color-scheme-primary);
 }
-#dialogBlur{
+.dialogBlur{
 	position: fixed;
 	z-index: 9999;
 	top: 0;
@@ -70,7 +70,7 @@ md-filled-tonal-icon-button > .iconBadge{
 	will-change: opacity;
 	transition: opacity 0.3s cubic-bezier(0.2, 0, 0, 1);
 }
-#dialogBlur.open{
+.dialogBlur.open{
 	opacity: 0.5;
 	pointer-events: auto;
 }

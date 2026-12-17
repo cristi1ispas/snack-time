@@ -73,7 +73,6 @@ function RefreshBrowser({ closeNavDrawer }) {
       </md-list-item>
 
       <md-dialog
-				pop-over
 				id='refreshBrowser'
 				className={`${needRefresh && 'green'}`}
 				type="alert"
@@ -94,7 +93,7 @@ function RefreshBrowser({ closeNavDrawer }) {
 				</div>
 			</md-dialog>
 			{createPortal(
-				<div id="dialogBlur" className={`${isRefreshDialogOpen && 'open'}`}></div>,
+				<div className={`dialogBlur ${isRefreshDialogOpen && 'open'}`}></div>,
 				document.body )}
     </>
   )

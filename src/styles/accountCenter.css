@@ -1,14 +1,11 @@
 #accountCenter{
 	position: fixed;
-	display: flex;
-	flex-direction: column;
 	background-color: var(--color-scheme-surface);
 	top: 0;
 	right: 0;
 	width: 100vw;
 	height: 100vh;
-	z-index: 5000;
-	will-change: transform;
+	z-index: 100;
 	transform: translateX(100%);
 	will-change: transform;
 	transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
@@ -34,6 +31,10 @@
 	top: 8px;
 	left: 8px;
 	--md-outlined-button-icon-size: 24px
+}
+#signOutDialog{
+	margin-top: 8px;
+	margin-left: 8px;
 }
 #accountPreview{
 	margin: 48px 0 8px 0;
@@ -72,33 +73,38 @@
 	background-color: var(--color-scheme-primary);
 	color: var(--color-scheme-on-primary);
 }
-md-list#accountSettingsList{
-	background-color: var(--color-scheme-surface-container);
-}
-md-list#accountSettingsList md-list-item.settingsTheme{
-	--md-list-item-top-space: 0;
-	--md-list-item-bottom-space: 0;
-	--md-list-item-leading-space: 0;
-	--md-list-item-trailing-space: 0;
-}
-md-list#accountSettingsList md-list-item.settingsTheme label[for="themeSwitch"]{
+
+.accountCenterWrapper > .accountLocationTheme{
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
-	width: 100%;
-	padding-left: 16px;
-	padding-right: 16px;
-	box-sizing: border-box;
-}
-md-list#accountSettingsList md-list-item.settingsTheme label[for="themeSwitch"] .iconsAndThemeSwitch{
-	display: flex;
 	flex-direction: row;
+	padding: 8px;
+	gap: 16px;
+}
+.accountLocationTheme > md-filled-tonal-button{
+	flex-grow: 1;
+	max-width: 67%;
+	--_icon-size: 20px;
+}
+.accountLocationTheme > .iconsAndThemeSwitch{
+	display: flex;
 	align-items: center;
+	justify-content: center;
 	gap: 4px;
-	margin: 12px 0 12px 0;
+	flex-grow: 1;
 }
 
-
+#accountSettingsList{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	padding: 8px;
+	column-gap: 8px;
+	row-gap: 8px;
+}
+#accountSettingsList md-list-item{
+	border-radius: 20px;
+	background-color: var(--color-scheme-secondary-container);
+}
 
 #signInPage{
 	position: absolute;
@@ -106,7 +112,7 @@ md-list#accountSettingsList md-list-item.settingsTheme label[for="themeSwitch"] 
 	left: 0;
 	width: 100vw;
 	height: 100vh;
-	z-index: 9000;
+	z-index: 110;
 	display: flex;
 	align-items: center;
 	transform: translateY(-100%);
