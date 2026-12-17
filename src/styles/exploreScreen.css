@@ -181,12 +181,10 @@ div.productDetailsPrice > sup{
 .productGridItem > md-outlined-icon-button.addToBasketBtn{
 	position: absolute;
 	bottom: 8px;
-	color: red;
 	right: 8px;
 	--md-outlined-icon-button-container-shape: 8px;
 	--md-outlined-icon-button-selected-container-color: var(--color-scheme-primary);
 }
-.productDetailsPrice > md-icon{
-	color: red;
+div.productDetailsPrice > svg{
 	margin-left: 4px;
 }

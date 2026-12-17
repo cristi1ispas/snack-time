@@ -57,13 +57,13 @@ function ExploreScreen() {
           ))
         )}
       </div>
-
+      {/*
       <md-dialog id="discardFiltersDialog" type="alert">
         <div slot="headline">
           <md-icon slot="icon">warning</md-icon>
           Filters not applied
         </div>
-        {/*<form slot="content" id="form-id" method="dialog">
+        <form slot="content" id="form-id" method="dialog">
           Are you sure you want to dismiss the changes?
         </form>
         <div slot="actions" className="actions">
@@ -74,7 +74,7 @@ function ExploreScreen() {
             <md-icon sot="icon">cancel</md-icon>
             Cancel
           </md-outlined-button>
-        </div>*/}
+        </div>
       </md-dialog>
       <md-fab
         id="filtersConfirmFAB"
@@ -82,6 +82,7 @@ function ExploreScreen() {
         label="Apply"
       ><md-icon slot="icon">check</md-icon>
       </md-fab>
+      */}
     </div>
   )
 }
